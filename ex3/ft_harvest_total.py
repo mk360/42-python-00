@@ -1,4 +1,4 @@
-def ft_harvest_total():
+def ft_harvest_total() -> None:
     total: int = 0
     i: int = 0
     while i < 3:

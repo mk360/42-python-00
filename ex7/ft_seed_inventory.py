@@ -1,4 +1,4 @@
-def ft_seed_inventory(seed_type: str, quantity: int, unit: str):
+def ft_seed_inventory(seed_type: str, quantity: int, unit: str) -> None:
     descriptive_string = ""
     if unit not in ("packets", "grams", "area"):
         print("Unknown unit type")
